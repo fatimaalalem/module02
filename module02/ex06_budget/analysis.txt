@@ -1,0 +1,64 @@
+1. SPENDING BY CATEGORY (€)
+
+| Category            | 3 months ago | 2 months ago | Last month |     Total |
+|---------------------|--------------|--------------|------------|-----------|
+| Housing             |     2,110.00 |     2,110.00 |   2,110.00 |  6,330.00 |
+| Food                |       570.95 |       847.60 |     688.60 |  2,107.15 |
+| Transport           |       164.40 |       208.80 |     164.40 |    537.60 |
+| Utilities & telecom |       180.40 |       187.10 |     173.60 |    541.10 |
+| Insurance           |       134.00 |       134.00 |     134.00 |    402.00 |
+| Subscriptions       |        80.97 |        80.97 |     113.96 |    275.90 |
+| Leisure             |       232.00 |       102.90 |      72.00 |    406.90 |
+| Children            |         0.00 |       240.00 |      87.60 |    327.60 |
+| Health              |        23.80 |         0.00 |      15.40 |     39.20 |
+| Moving              |         0.00 |         0.00 |      54.90 |     54.90 |
+| Total               |     3,496.52 |     3,911.37 |   3,614.46 | 11,022.35 |
+
+Housing = rent and parking. Food includes the school canteen.
+Subscriptions include streaming, music, Galactic Prime and fitness.
+
+
+2. ANOMALIES
+
+| Date                      | Label                              | Amount (€)        | Problem                                                  |
+|---------------------------|------------------------------------|-------------------|----------------------------------------------------------|
+| 2 months ago, day 14      | CARD HYPERION SUPERMARKET          | 132.40 x 2        | Identical charge twice on one day: likely double payment |
+| Every month, day 12       | DD STREAMGALAXY                    | 2 charges a month | Possible duplicate subscription                          |
+| Last month, day 12        | DD STREAMGALAXY                    | 15.99             | One charge rose from 12.99 (+3.00)                       |
+| Last month, day 14        | DD GALACTIC PRIME MONTHLY          | 29.99             | New recurring charge: check that someone signed up       |
+|                           | SUBSCRIPTION                       |                   |                                                          |
+| Every month, days 7 and 8 | DD VOGON INSURANCE HOME and        | 42.00 + 38.00     | Possible double cover: compare the two policies          |
+|                           | DD TOWEL INSURANCE HOME CONTENTS   |                   |                                                          |
+
+
+3. SAVINGS
+
+| Saving                                   | Calculation | Gain over a year (€) |
+|------------------------------------------|-------------|----------------------|
+| Cancel the second StreamGalaxy           | 12.99 x 12  |               155.88 |
+| Cancel Galactic Prime, if unwanted       | 29.99 x 12  |               359.88 |
+| Keep one home insurance, if they overlap | 38.00 x 12  |               456.00 |
+
+
+4. MONTHLY BUDGET ON MAGRATHEA
+
+| Item                    | Monthly amount (€) | Comment                                     |
+|-------------------------|--------------------|---------------------------------------------|
+| Rent                    |              1,650 | Charges included                            |
+| Electricity             |              95.37 | 3-month average; assumed not in charges     |
+| Broadband               |              35.00 | Current price, as an estimate               |
+| Mobile plans x2         |              50.00 | Current price, as an estimate               |
+| Groceries               |             621.58 | Average, without the duplicate 132.40       |
+| Fuel                    |              83.20 | 3-month average                             |
+| Spacecar insurance      |              54.00 | Assumes you keep the spacecar               |
+| Home insurance          |              42.00 | One policy; get a quote for the new flat    |
+| StreamGalaxy            |              15.99 | One subscription, at the higher price       |
+| Babel Music Family      |               9.99 | Unchanged                                   |
+| Leisure                 |             135.63 | 3-month average                             |
+| Children                |             109.20 | Average of holiday club and school supplies |
+| Health                  |              13.07 | 3-month average                             |
+| Total                   |           2,915.03 |                                             |
+
+Excluded: Light City rent (2,050), parking (60), transport pass (96),
+fitness club (45), school canteen (110), Galactic Prime (29.99),
+second home insurance (38) and moving boxes (one-off).
